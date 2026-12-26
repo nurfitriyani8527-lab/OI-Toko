@@ -1,4 +1,4 @@
-# Oi AI
+# Oi Toko
 
 Platform manajemen operasional bisnis multi-cabang berbasis Laravel dan gateway WhatsApp AI berbasis Node.js (Baileys).
 

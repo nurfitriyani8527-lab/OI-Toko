@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180" role="img" aria-label="Maskot Oi Pengingat Perlu Perhatian Segera">
+  <style>
+    .ink { stroke: #121A26; stroke-width: 4.8; stroke-linecap: round; stroke-linejoin: round; }
+    .ink-sm { stroke: #121A26; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+    @keyframes alertBob {
+      0%, 100% { transform: translateY(0px) rotate(-2deg); }
+      50% { transform: translateY(-5px) rotate(2deg); }
+    }
+    @keyframes megaShake {
+      0%, 100% { transform: rotate(-10deg); }
+      50% { transform: rotate(12deg); }
+    }
+    @keyframes soundWave {
+      0% { transform: scale(0.75); opacity: 0.9; }
+      100% { transform: scale(1.28); opacity: 0; }
+    }
+    @keyframes sirenFlash {
+      0%, 100% { fill: #F59E0B; }
+      50% { fill: #EF4444; }
+    }
+    @keyframes blink {
+      0%, 44%, 48%, 92%, 96%, 100% { transform: scaleY(1); }
+      46%, 94% { transform: scaleY(0.1); }
+    }
+    .guard { transform-origin: 84px 112px; animation: alertBob 1.6s ease-in-out infinite; }
+    .mega { transform-origin: 124px 96px; animation: megaShake 0.72s ease-in-out infinite; }
+    .wave { transform-origin: 158px 72px; animation: soundWave 1.1s ease-out infinite; }
+    .siren { animation: sirenFlash 0.9s ease-in-out infinite; }
+    .eyes { transform-box: fill-box; transform-origin: center; animation: blink 3.8s infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <defs>
+    <radialGradient id="oiAlertBg" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="68%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FED7AA" stop-opacity="0.35"/>
+    </radialGradient>
+  </defs>
+
+  <circle cx="90" cy="94" r="78" fill="url(#oiAlertBg)"/>
+
+  <g class="guard">
+    <!-- Kaki mungil -->
+    <rect x="62" y="134" width="12" height="18" rx="6" fill="#1E2E42" class="ink-sm"/>
+    <rect x="90" y="134" width="12" height="18" rx="6" fill="#1E2E42" class="ink-sm"/>
+
+    <!-- Tangan kiri pegang checklist pengingat -->
+    <path d="M48 104 Q32 106 28 96" fill="none" stroke="#121A26" stroke-width="10" stroke-linecap="round"/>
+    <path d="M48 104 Q32 106 28 96" fill="none" stroke="#F0A42E" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="28" cy="94" r="6.5" fill="#FFF8EB" class="ink-sm"/>
+
+    <!-- Badan Oi Bot -->
+    <rect x="46" y="56" width="76" height="80" rx="24" fill="#F0A42E" class="ink"/>
+    <path d="M64 63 H104 Q114 63 115 73 H53 Q54 63 64 63Z" fill="#FEF3C7" opacity="0.65"/>
+
+    <!-- Helm Pengawas + Lampu Sirine Kecil di Atas -->
+    <path d="M46 62 Q84 26 122 62 Z" fill="#FBBF24" class="ink-sm"/>
+    <rect x="42" y="58" width="84" height="8" rx="4" fill="#D97706" class="ink-sm"/>
+    <path d="M74 36 Q84 20 94 36 Z" class="siren ink-sm"/>
+
+    <!-- Visor wajah sigap & ramah -->
+    <rect x="57" y="72" width="54" height="39" rx="14" fill="#FFF8EB" class="ink-sm"/>
+    <ellipse cx="66" cy="100" rx="5" ry="3" fill="#FCA5A5" opacity="0.8"/>
+    <ellipse cx="102" cy="100" rx="5" ry="3" fill="#FCA5A5" opacity="0.8"/>
+    <g class="eyes">
+      <ellipse cx="73" cy="88" rx="5" ry="6.2" fill="#121A26"/>
+      <circle cx="74.8" cy="85.8" r="2" fill="#FFFFFF"/>
+      <ellipse cx="95" cy="88" rx="5" ry="6.2" fill="#121A26"/>
+      <circle cx="96.8" cy="85.8" r="2" fill="#FFFFFF"/>
+    </g>
+    <ellipse cx="84" cy="100" rx="6" ry="4.8" fill="#121A26"/>
+    <ellipse cx="84" cy="102" rx="3.4" ry="2" fill="#FB7185"/>
+
+    <!-- Sabuk pengawas -->
+    <rect x="64" y="117" width="40" height="12" rx="6" fill="#1E2E42" class="ink-sm"/>
+    <circle cx="84" cy="123" r="3.8" fill="#EF4444"/>
+
+    <!-- Tangan kanan pegang Megafon Pengingat! -->
+    <g class="mega">
+      <path d="M118 100 Q132 96 136 86" fill="none" stroke="#121A26" stroke-width="10" stroke-linecap="round"/>
+      <path d="M118 100 Q132 96 136 86" fill="none" stroke="#F0A42E" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M128 74 L160 58 V92 L128 82 Z" fill="#F43F5E" class="ink-sm"/>
+      <rect x="122" y="74" width="10" height="10" rx="3" fill="#FFFFFF" class="ink-sm"/>
+      <circle cx="132" cy="88" r="6" fill="#FFF8EB" class="ink-sm"/>
+    </g>
+  </g>
+
+  <!-- Gelombang suara pengingat -->
+  <g class="wave">
+    <path d="M166 62 Q176 74 166 86" fill="none" stroke="#F59E0B" stroke-width="4" stroke-linecap="round"/>
+    <path d="M172 54 Q184 74 172 94" fill="none" stroke="#EF4444" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

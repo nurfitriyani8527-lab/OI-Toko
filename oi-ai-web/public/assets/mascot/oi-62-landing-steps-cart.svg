@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 132" width="132" height="132" role="img" aria-label="Maskot Cara Belanja Mudah">
+  <style>
+    @keyframes lsBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @keyframes lsCheck { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.12); } }
+    @keyframes lsBlink { 0%, 44%, 48%, 92%, 96%, 100% { transform: scaleY(1); } 46%, 94% { transform: scaleY(0.12); } }
+    .bot { transform-origin: 54px 70px; animation: lsBob 2.3s ease-in-out infinite; }
+    .chk { transform-origin: 96px 34px; animation: lsCheck 1.8s ease-in-out infinite; }
+    .eyes { transform-box: fill-box; transform-origin: center; animation: lsBlink 4s infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="6" y="6" width="120" height="120" rx="30" fill="#F0F9FF"/>
+  <circle cx="66" cy="70" r="48" fill="#BAE6FD" opacity="0.6"/>
+  <g class="bot">
+    <rect x="18" y="34" width="60" height="58" rx="19" fill="#F0A42E" stroke="#121A26" stroke-width="4.4"/>
+    <rect x="27" y="44" width="42" height="31" rx="10.5" fill="#FFF8EB" stroke="#121A26" stroke-width="3.4"/>
+    <g class="eyes">
+      <ellipse cx="39" cy="57" rx="4" ry="4.9" fill="#121A26"/>
+      <circle cx="40.2" cy="55.4" r="1.4" fill="#FFFFFF"/>
+      <ellipse cx="57" cy="57" rx="4" ry="4.9" fill="#121A26"/>
+      <circle cx="58.2" cy="55.4" r="1.4" fill="#FFFFFF"/>
+    </g>
+    <path d="M41 66 Q48 73 55 66 Z" fill="#121A26"/>
+    <!-- Express Cart -->
+    <path d="M68 74 H114 L108 98 H74 Z" fill="#0EA5E9" stroke="#121A26" stroke-width="3.5" stroke-linejoin="round"/>
+    <circle cx="80" cy="108" r="6.5" fill="#121A26"/>
+    <circle cx="102" cy="108" r="6.5" fill="#121A26"/>
+    <rect x="78" y="60" width="22" height="16" rx="4" fill="#F59E0B" stroke="#121A26" stroke-width="3"/>
+  </g>
+  <g class="chk">
+    <circle cx="96" cy="34" r="18" fill="#10B981" stroke="#121A26" stroke-width="3.6"/>
+    <path d="M88 34 L94 40 L105 28" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

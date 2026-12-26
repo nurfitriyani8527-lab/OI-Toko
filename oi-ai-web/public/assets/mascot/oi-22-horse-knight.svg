@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 200" width="250" height="200" role="img" aria-label="Komandan Kavaleri Oi Berkuda Membawa Pedang">
+  <style>
+    .ink { stroke: #121A26; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+    .ink-sm { stroke: #121A26; stroke-width: 3.8; stroke-linecap: round; stroke-linejoin: round; }
+    .ink-xs { stroke: #121A26; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }
+
+    @keyframes chargeBob {
+      0%, 100% { transform: translateY(0px) rotate(-3deg); }
+      35% { transform: translateY(-9px) rotate(3deg); }
+      70% { transform: translateY(-2px) rotate(-1.5deg); }
+    }
+    @keyframes legA {
+      0%, 100% { transform: rotate(-32deg); }
+      50% { transform: rotate(28deg); }
+    }
+    @keyframes legB {
+      0%, 100% { transform: rotate(28deg); }
+      50% { transform: rotate(-32deg); }
+    }
+    @keyframes swordSwing {
+      0%, 100% { transform: rotate(-14deg); }
+      50% { transform: rotate(16deg); }
+    }
+    @keyframes capeFlow {
+      0%, 100% { transform: skewY(-6deg) scaleX(1); }
+      50% { transform: skewY(8deg) scaleX(1.08); }
+    }
+    @keyframes plumeWave {
+      0%, 100% { transform: rotate(-8deg); }
+      50% { transform: rotate(12deg); }
+    }
+    @keyframes dustKick {
+      0% { transform: translate(0, 0) scale(0.5); opacity: 0.9; }
+      100% { transform: translate(-28px, -11px) scale(1.35); opacity: 0; }
+    }
+    @keyframes glint {
+      0%, 100% { opacity: 0.3; transform: scale(0.7); }
+      50% { opacity: 1; transform: scale(1.25); }
+    }
+
+    .gallop { transform-origin: 120px 136px; animation: chargeBob 0.58s ease-in-out infinite; }
+    .lf-a { transform-origin: 146px 146px; animation: legA 0.58s ease-in-out infinite; }
+    .lf-b { transform-origin: 132px 146px; animation: legB 0.58s ease-in-out infinite; }
+    .lb-a { transform-origin: 84px 146px; animation: legB 0.58s ease-in-out infinite; }
+    .lb-b { transform-origin: 72px 146px; animation: legA 0.58s ease-in-out infinite; }
+    .sword-arm { transform-origin: 138px 88px; animation: swordSwing 0.58s ease-in-out infinite; }
+    .cape { transform-origin: 82px 92px; animation: capeFlow 0.45s ease-in-out infinite; }
+    .plume { transform-origin: 108px 40px; animation: plumeWave 0.5s ease-in-out infinite; }
+    .dust1 { transform-box: fill-box; transform-origin: center; animation: dustKick 0.58s ease-out infinite; }
+    .dust2 { transform-box: fill-box; transform-origin: center; animation: dustKick 0.58s ease-out 0.29s infinite; }
+    .spark { transform-box: fill-box; transform-origin: center; animation: glint 0.9s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <!-- Bayangan & debu derap cepat -->
+  <ellipse cx="116" cy="184" rx="60" ry="8" fill="#0F172A" opacity="0.28"/>
+  <g class="dust1">
+    <circle cx="48" cy="176" r="6.5" fill="#E0F2FE" opacity="0.9"/>
+    <circle cx="38" cy="172" r="4.2" fill="#FEF3C7" opacity="0.85"/>
+  </g>
+  <g class="dust2">
+    <circle cx="60" cy="178" r="5" fill="#BAE6FD" opacity="0.8"/>
+  </g>
+
+  <g class="gallop">
+    <!-- Ekor kuda putih berkibar -->
+    <path d="M62 122 Q36 112 28 134 Q42 142 60 134 Z" fill="#CBD5E1" class="ink-sm"/>
+
+    <!-- Kaki belakang layer -->
+    <g class="lb-b">
+      <rect x="68" y="144" width="12" height="30" rx="6" fill="#CBD5E1" class="ink-sm"/>
+      <rect x="67" y="168" width="14" height="8" rx="3" fill="#1E2E42" class="ink-xs"/>
+    </g>
+    <g class="lf-b">
+      <rect x="128" y="144" width="12" height="30" rx="6" fill="#CBD5E1" class="ink-sm"/>
+      <rect x="127" y="168" width="14" height="8" rx="3" fill="#1E2E42" class="ink-xs"/>
+    </g>
+
+    <!-- Badan Kuda Putih Gagah + Baju Zirah Emas -->
+    <rect x="60" y="110" width="96" height="44" rx="22" fill="#F8FAFC" class="ink"/>
+    <path d="M84 110 H134 V134 Q109 144 84 134 Z" fill="#0EA5E9" class="ink-sm"/>
+    <rect x="92" y="116" width="34" height="6" rx="3" fill="#FCD34D"/>
+
+    <!-- Leher & Kepala Kuda Putih -->
+    <path d="M138 118 Q152 92 168 84 Q182 78 188 94 Q190 105 178 114 L156 134 Z" fill="#F8FAFC" class="ink"/>
+    <!-- Surai kuda emas-amber -->
+    <path d="M148 93 Q142 82 152 78 Q155 70 166 74 Q169 82 156 95 Z" fill="#F59E0B" class="ink-xs"/>
+    <path d="M166 80 L171 66 L178 79 Z" fill="#F8FAFC" class="ink-xs"/>
+    <!-- Pelindung dahi kuda -->
+    <path d="M168 82 L182 88 L176 96 L165 90 Z" fill="#FBBF24" class="ink-xs"/>
+    <ellipse cx="186" cy="100" rx="14" ry="11.5" fill="#FEF3C7" class="ink-sm"/>
+    <circle cx="191" cy="97" r="2.2" fill="#121A26"/>
+    <path d="M182 105 Q188 109 194 104" fill="none" stroke="#121A26" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="173" cy="91" r="4" fill="#121A26"/>
+    <circle cx="174.3" cy="89.6" r="1.4" fill="#FFFFFF"/>
+
+    <!-- Kaki depan layer -->
+    <g class="lb-a">
+      <rect x="80" y="146" width="12" height="30" rx="6" fill="#F8FAFC" class="ink-sm"/>
+      <rect x="79" y="170" width="14" height="8" rx="3" fill="#1E2E42" class="ink-xs"/>
+    </g>
+    <g class="lf-a">
+      <rect x="142" y="146" width="12" height="30" rx="6" fill="#F8FAFC" class="ink-sm"/>
+      <rect x="141" y="170" width="14" height="8" rx="3" fill="#1E2E42" class="ink-xs"/>
+    </g>
+
+    <!-- Jubah Kesatria Berkibar -->
+    <g class="cape">
+      <path d="M84 86 Q50 82 34 102 Q54 114 84 106 Z" fill="#F43F5E" class="ink-sm"/>
+      <path d="M78 93 Q56 93 46 101" fill="none" stroke="#FDA4AF" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Badan Oi Kesatria -->
+    <rect x="82" y="54" width="58" height="60" rx="18" fill="#F0A42E" class="ink"/>
+    <!-- Pelindung dada kesatria -->
+    <path d="M88 98 H134 V110 Q111 116 88 110 Z" fill="#1E2E42" class="ink-xs"/>
+    <circle cx="111" cy="105" r="4" fill="#38BDF8"/>
+
+    <!-- Helm Kesatria + Jambul Merah-Emas -->
+    <g class="plume">
+      <path d="M108 42 Q92 22 72 32 Q84 44 104 46 Z" fill="#F43F5E" class="ink-xs"/>
+      <path d="M108 42 Q98 20 84 22 Q94 34 108 44 Z" fill="#FBBF24" class="ink-xs"/>
+    </g>
+    <path d="M82 60 Q111 26 140 60 Z" fill="#94A3B8" class="ink-sm"/>
+    <path d="M96 50 Q111 36 126 50" fill="none" stroke="#F8FAFC" stroke-width="3.5" stroke-linecap="round"/>
+    <rect x="80" y="56" width="62" height="7" rx="3.5" fill="#FBBF24" class="ink-xs"/>
+
+    <!-- Visor wajah bersemangat -->
+    <rect x="91" y="66" width="40" height="29" rx="11" fill="#FFF8EB" class="ink-xs"/>
+    <ellipse cx="98" cy="87" rx="3.8" ry="2.2" fill="#FCA5A5" opacity="0.8"/>
+    <ellipse cx="124" cy="87" rx="3.8" ry="2.2" fill="#FCA5A5" opacity="0.8"/>
+    <!-- Alis heroik + mata berbinar -->
+    <path d="M98 72 L107 74" stroke="#121A26" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M124 72 L115 74" stroke="#121A26" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="103" cy="79" r="4.2" fill="#121A26"/>
+    <circle cx="104.5" cy="77.5" r="1.5" fill="#FFFFFF"/>
+    <circle cx="119" cy="79" r="4.2" fill="#121A26"/>
+    <circle cx="120.5" cy="77.5" r="1.5" fill="#FFFFFF"/>
+    <path d="M104 86 Q111 93 118 86 Z" fill="#121A26"/>
+
+    <!-- Tangan kanan mengayun PEDANG berkilau ke depan! -->
+    <g class="sword-arm">
+      <path d="M136 88 Q154 84 166 72" fill="none" stroke="#121A26" stroke-width="10" stroke-linecap="round"/>
+      <path d="M136 88 Q154 84 166 72" fill="none" stroke="#F0A42E" stroke-width="4.5" stroke-linecap="round"/>
+      <!-- Pedang kesatria berkilau -->
+      <path d="M174 64 L222 24 L228 28 L184 72 Z" fill="#E2E8F0" class="ink-xs"/>
+      <path d="M178 66 L221 28" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- Gagang & pelindung emas pedang -->
+      <line x1="165" y1="57" x2="185" y2="77" stroke="#F59E0B" stroke-width="6" stroke-linecap="round"/>
+      <line x1="165" y1="57" x2="185" y2="77" stroke="#121A26" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="166" cy="72" r="6.5" fill="#FFF8EB" class="ink-xs"/>
+      <!-- Kilau ujung pedang -->
+      <g class="spark">
+        <path d="M228 14 Q228 22 236 22 Q228 22 228 30 Q228 22 220 22 Q228 22 228 14Z" fill="#FCD34D" stroke="#121A26" stroke-width="1.8"/>
+      </g>
+    </g>
+  </g>
+</svg>

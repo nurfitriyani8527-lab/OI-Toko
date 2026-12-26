@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Maskot KPI Nilai Aset Stok">
+  <style>
+    @keyframes avBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3.5px); } }
+    @keyframes avGem { 0%, 100% { transform: translateY(0px) scale(1); } 50% { transform: translateY(-5px) scale(1.1); } }
+    @keyframes avBlink { 0%, 44%, 48%, 92%, 96%, 100% { transform: scaleY(1); } 46%, 94% { transform: scaleY(0.12); } }
+    .bot { transform-origin: 54px 70px; animation: avBob 2.4s ease-in-out infinite; }
+    .gem { transform-origin: 88px 30px; animation: avGem 1.7s ease-in-out infinite; }
+    .eyes { transform-box: fill-box; transform-origin: center; animation: avBlink 3.9s infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="4" y="4" width="112" height="112" rx="28" fill="#FEF3C7"/>
+  <circle cx="58" cy="64" r="45" fill="#FDE68A" opacity="0.72"/>
+  <g class="bot">
+    <rect x="20" y="36" width="62" height="62" rx="20" fill="#F0A42E" stroke="#121A26" stroke-width="4.6"/>
+    <rect x="29" y="47" width="44" height="33" rx="11" fill="#FFF8EB" stroke="#121A26" stroke-width="3.5"/>
+    <g class="eyes">
+      <ellipse cx="42" cy="61" rx="4.2" ry="5.2" fill="#121A26"/>
+      <circle cx="43.5" cy="59.2" r="1.5" fill="#FFFFFF"/>
+      <ellipse cx="60" cy="61" rx="4.2" ry="5.2" fill="#121A26"/>
+      <circle cx="61.5" cy="59.2" r="1.5" fill="#FFFFFF"/>
+    </g>
+    <path d="M44 71 Q51 78 58 71 Z" fill="#121A26"/>
+    <!-- Vault Gold Bar -->
+    <rect x="58" y="66" width="42" height="32" rx="8" fill="#182334" stroke="#121A26" stroke-width="3.8"/>
+    <circle cx="79" cy="82" r="8" fill="#FBBF24" stroke="#FFFBEB" stroke-width="2.4"/>
+    <circle cx="79" cy="82" r="3" fill="#121A26"/>
+  </g>
+  <g class="gem">
+    <polygon points="88,12 104,26 88,44 72,26" fill="#38BDF8" stroke="#121A26" stroke-width="3.4" stroke-linejoin="round"/>
+    <polygon points="88,12 96,26 88,44 80,26" fill="#BAE6FD" opacity="0.7"/>
+  </g>
+</svg>

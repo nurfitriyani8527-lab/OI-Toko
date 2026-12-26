@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220" role="img" aria-label="Maskot Oi Terbang dengan Pesawat Pesan WhatsApp">
+  <style>
+    .ink { stroke: #121A26; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+    .ink-sm { stroke: #121A26; stroke-width: 3.8; stroke-linecap: round; stroke-linejoin: round; }
+    .ink-xs { stroke: #121A26; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }
+    @keyframes flyGlide {
+      0%, 100% { transform: translate(0px, 2px) rotate(-4deg); }
+      50% { transform: translate(4px, -9px) rotate(3deg); }
+    }
+    @keyframes scarfFlow {
+      0%, 100% { transform: skewY(-6deg) scaleX(1); }
+      50% { transform: skewY(8deg) scaleX(1.08); }
+    }
+    @keyframes trailDash {
+      from { stroke-dashoffset: 30; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes starTwinkle {
+      0%, 100% { transform: scale(0.75); opacity: 0.4; }
+      50% { transform: scale(1.2); opacity: 1; }
+    }
+    @keyframes blink {
+      0%, 44%, 48%, 92%, 96%, 100% { transform: scaleY(1); }
+      46%, 94% { transform: scaleY(0.1); }
+    }
+    .rider { transform-origin: 112px 116px; animation: flyGlide 1.9s ease-in-out infinite; }
+    .scarf { transform-origin: 84px 104px; animation: scarfFlow 0.65s ease-in-out infinite; }
+    .trail { stroke-dasharray: 9 7; animation: trailDash 0.9s linear infinite; }
+    .sp1 { transform-box: fill-box; transform-origin: center; animation: starTwinkle 1.7s ease-in-out infinite; }
+    .sp2 { transform-box: fill-box; transform-origin: center; animation: starTwinkle 1.7s ease-in-out 0.6s infinite; }
+    .eyes { transform-box: fill-box; transform-origin: center; animation: blink 3.8s infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <defs>
+    <radialGradient id="oiWaHeroBg" cx="45%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="58%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#A7F3D0" stop-opacity="0.7"/>
+    </radialGradient>
+  </defs>
+
+  <circle cx="110" cy="110" r="98" fill="url(#oiWaHeroBg)"/>
+
+  <!-- Jejak garis terbang pesan melengkung -->
+  <path d="M20 172 Q58 166 90 144" fill="none" stroke="#10B981" stroke-width="4" stroke-linecap="round" class="trail"/>
+  <path d="M28 184 Q66 178 96 156" fill="none" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" class="trail"/>
+
+  <!-- Bintang kilau -->
+  <g class="sp1">
+    <path d="M44 46 Q44 54 52 54 Q44 54 44 62 Q44 54 36 54 Q44 54 44 46Z" fill="#FBBF24" stroke="#121A26" stroke-width="2"/>
+  </g>
+  <g class="sp2">
+    <path d="M184 42 Q184 49 191 49 Q184 49 184 56 Q184 49 177 49 Q184 49 184 42Z" fill="#10B981" stroke="#121A26" stroke-width="2"/>
+  </g>
+
+  <g class="rider">
+    <!-- Syal pilot hijau berkibar -->
+    <g class="scarf">
+      <path d="M84 98 Q50 96 36 116 Q58 124 84 112 Z" fill="#10B981" class="ink-sm"/>
+    </g>
+
+    <!-- Pesawat Kertas Pesan WhatsApp Besar -->
+    <path d="M36 140 L194 94 L118 168 L104 142 Z" fill="#FFFFFF" class="ink"/>
+    <path d="M194 94 L104 142 L106 160 L122 146 Z" fill="#A7F3D0" class="ink-sm"/>
+    <path d="M36 140 L194 94 L104 142 Z" fill="#ECFDF5" stroke="#121A26" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Garis aksen hijau di sayap -->
+    <line x1="88" y1="132" x2="156" y2="108" stroke="#10B981" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Badan Oi Bot menunggang pesawat pesan -->
+    <rect x="78" y="48" width="68" height="70" rx="22" fill="#F0A42E" class="ink"/>
+    <path d="M95 54 H129 Q138 54 139 64 H85 Q86 54 95 54Z" fill="#FEF3C7" opacity="0.65"/>
+
+    <!-- Kacamata Pilot Keren di Dahi -->
+    <rect x="76" y="46" width="72" height="16" rx="8" fill="#1E2E42" class="ink-xs"/>
+    <circle cx="98" cy="54" r="9" fill="#38BDF8" class="ink-xs"/>
+    <circle cx="95.5" cy="51.5" r="2.5" fill="#FFFFFF"/>
+    <circle cx="126" cy="54" r="9" fill="#38BDF8" class="ink-xs"/>
+    <circle cx="123.5" cy="51.5" r="2.5" fill="#FFFFFF"/>
+
+    <!-- Visor wajah antusias -->
+    <rect x="88" y="68" width="48" height="36" rx="13" fill="#FFF8EB" class="ink-sm"/>
+    <ellipse cx="96" cy="95" rx="4.5" ry="2.6" fill="#FCA5A5" opacity="0.8"/>
+    <ellipse cx="128" cy="95" rx="4.5" ry="2.6" fill="#FCA5A5" opacity="0.8"/>
+    <g class="eyes">
+      <ellipse cx="103" cy="84" rx="4.6" ry="5.8" fill="#121A26"/>
+      <circle cx="104.6" cy="82" r="1.8" fill="#FFFFFF"/>
+      <ellipse cx="121" cy="84" rx="4.6" ry="5.8" fill="#121A26"/>
+      <circle cx="122.6" cy="82" r="1.8" fill="#FFFFFF"/>
+    </g>
+    <path d="M104 93 Q112 103 120 93 Z" fill="#121A26"/>
+    <path d="M108 96.5 Q112 99.5 116 96.5" fill="#FB7185"/>
+
+    <!-- Tangan kanan menunjuk maju penuh semangat -->
+    <path d="M144 90 Q162 84 170 72" fill="none" stroke="#121A26" stroke-width="10" stroke-linecap="round"/>
+    <path d="M144 90 Q162 84 170 72" fill="none" stroke="#F0A42E" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="170" cy="70" r="7" fill="#FFF8EB" class="ink-xs"/>
+  </g>
+</svg>

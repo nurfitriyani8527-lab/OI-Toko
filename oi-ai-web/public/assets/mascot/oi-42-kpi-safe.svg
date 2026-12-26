@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Maskot KPI Stok Aman">
+  <style>
+    @keyframes safeBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
+    @keyframes chkPop { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.12); } }
+    @keyframes blink { 0%, 44%, 48%, 92%, 96%, 100% { transform: scaleY(1); } 46%, 94% { transform: scaleY(0.1); } }
+    .bot { transform-origin: 54px 68px; animation: safeBob 2.4s ease-in-out infinite; }
+    .chk { transform-origin: 90px 30px; animation: chkPop 1.8s ease-in-out infinite; }
+    .eyes { transform-box: fill-box; transform-origin: center; animation: blink 4s infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="4" y="4" width="112" height="112" rx="28" fill="#ECFDF5"/>
+  <circle cx="60" cy="64" r="46" fill="#D1FAE5" opacity="0.72"/>
+  <g class="bot">
+    <rect x="22" y="36" width="64" height="64" rx="21" fill="#F0A42E" stroke="#121A26" stroke-width="4.8"/>
+    <path d="M37 42 H71 Q79 42 80 50 H28 Q29 42 37 42Z" fill="#FEF3C7" opacity="0.65"/>
+    <rect x="31" y="48" width="46" height="34" rx="12" fill="#FFF8EB" stroke="#121A26" stroke-width="3.6"/>
+    <g class="eyes">
+      <ellipse cx="44" cy="62" rx="4.5" ry="5.6" fill="#121A26"/>
+      <circle cx="45.5" cy="60" r="1.7" fill="#FFFFFF"/>
+      <ellipse cx="64" cy="62" rx="4.5" ry="5.6" fill="#121A26"/>
+      <circle cx="65.5" cy="60" r="1.7" fill="#FFFFFF"/>
+    </g>
+    <path d="M46 72 Q54 80 62 72 Z" fill="#121A26"/>
+    <ellipse cx="38" cy="72" rx="4.2" ry="2.5" fill="#FCA5A5" opacity="0.8"/>
+    <ellipse cx="70" cy="72" rx="4.2" ry="2.5" fill="#FCA5A5" opacity="0.8"/>
+  </g>
+  <g class="chk">
+    <circle cx="90" cy="30" r="18" fill="#10B981" stroke="#121A26" stroke-width="3.8"/>
+    <path d="M82 30 L88 36 L99 24" fill="none" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

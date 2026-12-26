@@ -1,0 +1,89 @@
+name: Deploy oi-ai-bot to cPanel (FTP)
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-oitoko-bot
+  cancel-in-progress: false
+
+jobs:
+  test-and-deploy:
+    name: Smoke Test & Upload Bot Code via FTP
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check FTP secrets availability
+        id: check_secrets
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          if [ -n "$FTP_SERVER" ] && [ -n "$FTP_USERNAME" ] && [ -n "$FTP_PASSWORD" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "::notice title=FTP Secrets Belum Diisi::Isi secret FTP_SERVER, FTP_USERNAME, dan FTP_PASSWORD di Settings > Secrets and variables > Actions untuk mengaktifkan auto-upload FTP ke cPanel."
+          fi
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies & run smoke tests
+        run: |
+          npm ci --ignore-scripts
+          npm test
+
+      - name: Install lftp
+        if: steps.check_secrets.outputs.ready == 'true'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+
+      - name: Deploy code to cPanel via lftp (preserves .env, auth_info, node_modules, logs)
+        if: steps.check_secrets.outputs.ready == 'true'
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_SERVER_DIR: ${{ secrets.FTP_SERVER_DIR || '.' }}
+        run: |
+          set -euo pipefail
+          lftp -p 21 -u "$FTP_USERNAME","$FTP_PASSWORD" "$FTP_SERVER" <<EOF
+          set ftp:passive-mode true
+          set ftp:ssl-allow true
+          set ftp:ssl-force false
+          set ftp:ssl-protect-data false
+          set ssl:verify-certificate false
+          set net:timeout 25
+          set net:max-retries 4
+          set net:reconnect-interval-base 5
+          set mirror:parallel-transfer-count 2
+          set mirror:set-permissions false
+          mirror -R --no-perms --verbose=1 \
+            --exclude-glob .git/ \
+            --exclude-glob .git/** \
+            --exclude-glob .github/ \
+            --exclude-glob .github/** \
+            --exclude-glob .gitignore \
+            --exclude-glob .env \
+            --exclude-glob .env.* \
+            --exclude-glob auth_info/ \
+            --exclude-glob auth_info/** \
+            --exclude-glob node_modules/ \
+            --exclude-glob node_modules/** \
+            --exclude-glob *.log \
+            --exclude-glob *.pid \
+            --exclude-glob *.zip \
+            --exclude-glob *.md \
+            . "$FTP_SERVER_DIR"
+          quit
+          EOF

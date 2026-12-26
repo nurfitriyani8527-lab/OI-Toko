@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Maskot KPI Stok Perlu Restock">
+  <style>
+    @keyframes restockBob { 0%, 100% { transform: translateY(0px) rotate(-2deg); } 50% { transform: translateY(-3.5px) rotate(2deg); } }
+    @keyframes badgePulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.14); } }
+    @keyframes blink { 0%, 44%, 48%, 92%, 96%, 100% { transform: scaleY(1); } 46%, 94% { transform: scaleY(0.1); } }
+    .bot { transform-origin: 58px 68px; animation: restockBob 2.2s ease-in-out infinite; }
+    .alert { transform-origin: 92px 30px; animation: badgePulse 1.4s ease-in-out infinite; }
+    .eyes { transform-box: fill-box; transform-origin: center; animation: blink 3.8s infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="4" y="4" width="112" height="112" rx="28" fill="#FEF2F2"/>
+  <circle cx="60" cy="64" r="46" fill="#FEE2E2" opacity="0.75"/>
+  <g class="bot">
+    <!-- Badan Oi Bot pakai helm kecil -->
+    <rect x="22" y="34" width="66" height="64" rx="21" fill="#F0A42E" stroke="#121A26" stroke-width="4.6"/>
+    <path d="M24 44 Q55 18 86 44 Z" fill="#F59E0B" stroke="#121A26" stroke-width="3.6"/>
+    <rect x="31" y="48" width="48" height="34" rx="12" fill="#FFF8EB" stroke="#121A26" stroke-width="3.5"/>
+    <g class="eyes">
+      <ellipse cx="45" cy="62" rx="4.6" ry="5.8" fill="#121A26"/>
+      <circle cx="46.5" cy="60" r="1.8" fill="#FFFFFF"/>
+      <ellipse cx="65" cy="62" rx="4.6" ry="5.8" fill="#121A26"/>
+      <circle cx="66.5" cy="60" r="1.8" fill="#FFFFFF"/>
+    </g>
+    <ellipse cx="55" cy="73" rx="5" ry="3.8" fill="#121A26"/>
+    <!-- Peti stok di bawah -->
+    <rect x="32" y="84" width="46" height="22" rx="5" fill="#D97706" stroke="#121A26" stroke-width="3.8"/>
+    <line x1="34" y1="95" x2="76" y2="95" stroke="#121A26" stroke-width="2.5"/>
+  </g>
+  <g class="alert">
+    <circle cx="92" cy="30" r="17" fill="#F43F5E" stroke="#121A26" stroke-width="3.8"/>
+    <line x1="92" y1="21" x2="92" y2="32" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round"/>
+    <circle cx="92" cy="39" r="2.6" fill="#FFFFFF"/>
+  </g>
+</svg>

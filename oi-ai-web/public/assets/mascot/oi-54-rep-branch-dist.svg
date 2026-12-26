@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Maskot Distribusi Aset Antar Cabang">
+  <style>
+    @keyframes bdBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3.5px); } }
+    @keyframes bdDash { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
+    @keyframes bdPin { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    .bot { transform-origin: 42px 72px; animation: bdBob 2.4s ease-in-out infinite; }
+    .arc { stroke-dasharray: 6 6; animation: bdDash 1.2s linear infinite; }
+    .pin { transform-origin: 92px 34px; animation: bdPin 1.7s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="4" y="4" width="112" height="112" rx="28" fill="#F0F9FF"/>
+  <circle cx="60" cy="64" r="45" fill="#BAE6FD" opacity="0.62"/>
+  <!-- Mini Branch Network Board -->
+  <rect x="52" y="20" width="54" height="44" rx="12" fill="#182334" stroke="#121A26" stroke-width="3.4"/>
+  <path class="arc" d="M64 52 Q79 26 94 46" fill="none" stroke="#FCD34D" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="64" cy="52" r="4.5" fill="#10B981"/>
+  <circle cx="79" cy="36" r="4.5" fill="#38BDF8"/>
+  <g class="pin">
+    <circle cx="94" cy="46" r="5.5" fill="#F59E0B" stroke="#FFFFFF" stroke-width="2"/>
+  </g>
+  <g class="bot">
+    <rect x="14" y="42" width="54" height="54" rx="18" fill="#F0A42E" stroke="#121A26" stroke-width="4.4"/>
+    <rect x="22" y="52" width="38" height="28" rx="10" fill="#FFF8EB" stroke="#121A26" stroke-width="3.2"/>
+    <ellipse cx="33" cy="63" rx="3.6" ry="4.5" fill="#121A26"/>
+    <circle cx="34.2" cy="61.5" r="1.3" fill="#FFFFFF"/>
+    <ellipse cx="49" cy="63" rx="3.6" ry="4.5" fill="#121A26"/>
+    <circle cx="50.2" cy="61.5" r="1.3" fill="#FFFFFF"/>
+    <path d="M35 72 Q41 78 47 72 Z" fill="#121A26"/>
+    <!-- Pointing Arm -->
+    <path d="M66 68 Q78 62 84 54" fill="none" stroke="#121A26" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M66 68 Q78 62 84 54" fill="none" stroke="#F0A42E" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="85" cy="53" r="4.5" fill="#FFF8EB" stroke="#121A26" stroke-width="2.6"/>
+  </g>
+</svg>

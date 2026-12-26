@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Oi Bot Peta dan Pin Cabang">
+  <style>
+  .ink { stroke: #121A26; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+  .ink-sm { stroke: #121A26; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
+  @keyframes blink {
+    0%, 44%, 48%, 94%, 98%, 100% { transform: scaleY(1); }
+    46%, 96% { transform: scaleY(0.12); }
+  }
+  @keyframes bob {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-6px); }
+  }
+  @keyframes sway {
+    0%, 100% { transform: rotate(-4deg); }
+    50% { transform: rotate(4deg); }
+  }
+  @keyframes waveR {
+    0%, 100% { transform: rotate(-28deg); }
+    50% { transform: rotate(24deg); }
+  }
+  @keyframes waveL {
+    0%, 100% { transform: rotate(18deg); }
+    50% { transform: rotate(-16deg); }
+  }
+  @keyframes legA {
+    0%, 100% { transform: rotate(-24deg); }
+    50% { transform: rotate(24deg); }
+  }
+  @keyframes legB {
+    0%, 100% { transform: rotate(24deg); }
+    50% { transform: rotate(-24deg); }
+  }
+  @keyframes runBounce {
+    0%, 100% { transform: translateY(0px) rotate(4deg); }
+    25% { transform: translateY(-9px) rotate(6deg); }
+    50% { transform: translateY(0px) rotate(3deg); }
+    75% { transform: translateY(-9px) rotate(6deg); }
+  }
+  @keyframes fly {
+    0%, 100% { transform: translate(0px, 0px) rotate(-6deg); }
+    50% { transform: translate(5px, -11px) rotate(-2deg); }
+  }
+  @keyframes cape {
+    0%, 100% { transform: skewY(-4deg) scaleX(1); }
+    50% { transform: skewY(5deg) scaleX(1.08); }
+  }
+  @keyframes pulseRing {
+    0%, 100% { opacity: 0.25; transform: scale(0.92); }
+    50% { opacity: 0.95; transform: scale(1.08); }
+  }
+  @keyframes eq {
+    0%, 100% { transform: scaleY(0.45); }
+    50% { transform: scaleY(1.15); }
+  }
+  @keyframes sparkle {
+    0%, 100% { opacity: 0.35; transform: scale(0.75) rotate(0deg); }
+    50% { opacity: 1; transform: scale(1.12) rotate(18deg); }
+  }
+  @keyframes floatSoft {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-5px); }
+  }
+  @keyframes scratch {
+    0%, 100% { transform: rotate(-10deg); }
+    50% { transform: rotate(8deg); }
+  }
+  @keyframes shadowPulse {
+    0%, 100% { transform: scaleX(1); opacity: 0.16; }
+    50% { transform: scaleX(0.84); opacity: 0.09; }
+  }
+  .eyes { transform-box: fill-box; transform-origin: center; animation: blink 4.2s infinite; }
+  .bob { transform-box: fill-box; transform-origin: center bottom; animation: bob 2.8s ease-in-out infinite; }
+  .sway { transform-box: fill-box; transform-origin: center bottom; animation: sway 2.4s ease-in-out infinite; }
+  .wave-r { transform-origin: 162px 134px; animation: waveR 0.72s ease-in-out infinite; }
+  .wave-l { transform-origin: 78px 134px; animation: waveL 1.5s ease-in-out infinite; }
+  .leg-a { transform-origin: 102px 176px; animation: legA 0.42s ease-in-out infinite; }
+  .leg-b { transform-origin: 138px 176px; animation: legB 0.42s ease-in-out infinite; }
+  .arm-run-l { transform-origin: 78px 134px; animation: legB 0.42s ease-in-out infinite; }
+  .arm-run-r { transform-origin: 162px 134px; animation: legA 0.42s ease-in-out infinite; }
+  .run-body { transform-origin: 120px 140px; animation: runBounce 0.84s ease-in-out infinite; }
+  .fly-body { transform-origin: 120px 128px; animation: fly 2.6s ease-in-out infinite; }
+  .cape-flap { transform-origin: 82px 126px; animation: cape 0.65s ease-in-out infinite; }
+  .shadow { transform-box: fill-box; transform-origin: center; animation: shadowPulse 2.8s ease-in-out infinite; }
+  .sp1 { transform-box: fill-box; transform-origin: center; animation: sparkle 2.1s ease-in-out infinite; }
+  .sp2 { transform-box: fill-box; transform-origin: center; animation: sparkle 2.1s ease-in-out 0.7s infinite; }
+  .flt { transform-box: fill-box; transform-origin: center; animation: floatSoft 2.3s ease-in-out infinite; }
+  .scratch-arm { transform-origin: 162px 132px; animation: scratch 0.9s ease-in-out infinite; }
+  .eq1 { transform-box: fill-box; transform-origin: center; animation: eq 0.58s ease-in-out infinite; }
+  .eq2 { transform-box: fill-box; transform-origin: center; animation: eq 0.58s ease-in-out 0.16s infinite; }
+  .eq3 { transform-box: fill-box; transform-origin: center; animation: eq 0.58s ease-in-out 0.32s infinite; }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; }
+  }
+</style>
+  
+      <ellipse cx="120" cy="214" rx="54" ry="9" fill="#121A26" class="shadow"/>
+      
+  <g class="sp2">
+    <path d="M44 53 Q44 62 53 62 Q44 62 44 71 Q44 62 35 62 Q44 62 44 53Z" fill="#F0A42E" stroke="#121A26" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+
+      <!-- Pin lokasi raksasa berkedip di kanan -->
+      <g class="flt">
+        <ellipse cx="190" cy="138" rx="18" ry="6" fill="#10B981" opacity="0.35"/>
+        <path d="M190 136 C174 114 162 98 162 82 A28 28 0 1 1 218 82 C218 98 206 114 190 136 Z" fill="#10B981" class="ink"/>
+        <circle cx="190" cy="82" r="11" fill="#FFFFFF" class="ink-sm"/>
+        <circle cx="190" cy="82" r="4.5" fill="#F0A42E"/>
+      </g>
+      <g class="bob" transform="translate(-14, 2)">
+        
+  <g>
+    <rect x="94" y="176" width="14" height="22" rx="7" fill="#1E2E42" class="ink-sm"/>
+    <ellipse cx="97" cy="200" rx="13" ry="7" fill="#1E2E42" class="ink-sm"/>
+    <rect x="132" y="176" width="14" height="22" rx="7" fill="#1E2E42" class="ink-sm"/>
+    <ellipse cx="143" cy="200" rx="13" ry="7" fill="#1E2E42" class="ink-sm"/>
+  </g>
+
+        <!-- Tangan kiri pegang peta lipat mini -->
+        <g class="flt">
+          <path d="M26 122 L44 112 L60 122 L76 112 V154 L60 164 L44 154 L26 164 Z" fill="#FFF8EB" class="ink-sm"/>
+          <path d="M44 112 V154 M60 122 V164" stroke="#2A4365" stroke-width="2.5" opacity="0.45"/>
+          <path d="M34 146 Q50 128 68 134" fill="none" stroke="#D98A1C" stroke-width="3.5" stroke-dasharray="4 4" stroke-linecap="round"/>
+          <circle cx="34" cy="146" r="4" fill="#10B981"/>
+          <circle cx="68" cy="134" r="4" fill="#1E2E42"/>
+        </g>
+        <path d="M74 138 L64 144" stroke="#121A26" stroke-width="13" stroke-linecap="round"/>
+        <circle cx="64" cy="144" r="7.5" fill="#FFF8EB" class="ink-sm"/>
+        <!-- Tangan kanan menunjuk pin lokasi -->
+        <g class="wave-r">
+          <path d="M166 132 Q184 124 190 108" fill="none" stroke="#121A26" stroke-width="13" stroke-linecap="round"/>
+          <path d="M166 132 Q184 124 190 108" fill="none" stroke="#F0A42E" stroke-width="5.5" stroke-linecap="round"/>
+          <circle cx="190" cy="106" r="8" fill="#FFF8EB" class="ink-sm"/>
+        </g>
+        
+  
+    <line x1="120" y1="68" x2="120" y2="50" class="ink"/>
+    <circle cx="120" cy="44" r="9" fill="#10B981" class="ink-sm"/>
+    <circle cx="117" cy="41" r="2.6" fill="#FFFFFF" opacity="0.85"/>
+  
+  <!-- Badan utama rounded-square ala maskot Understudy/Duolingo -->
+  <rect x="70" y="68" width="100" height="110" rx="28" fill="#F0A42E" class="ink"/>
+  <!-- Highlight atas & shading bawah -->
+  <path d="M98 76 H142 Q158 76 160 92 H80 Q82 76 98 76Z" fill="#FCD58D" opacity="0.65"/>
+  <path d="M74 150 Q120 164 166 150 V156 Q166 174 148 174 H92 Q74 174 74 156Z" fill="#D98A1C" opacity="0.55"/>
+  <!-- Aksen dasi/sabuk navy kecil biar terasa nuansa bisnis Oi AI -->
+  <rect x="86" y="150" width="68" height="16" rx="8" fill="#1E2E42" class="ink-sm"/>
+  <circle cx="120" cy="158" r="4.5" fill="#10B981"/>
+
+  <!-- Visor wajah krem hangat -->
+  <rect x="86" y="88" width="68" height="50" rx="18" fill="#FFF8EB" class="ink-sm"/>
+
+  <!-- Pipi merona -->
+  <ellipse cx="97" cy="123" rx="6.5" ry="4" fill="#F59E92" opacity="0.72"/>
+  <ellipse cx="143" cy="123" rx="6.5" ry="4" fill="#F59E92" opacity="0.72"/>
+
+  <!-- Mata berkedip -->
+  <g class="eyes">
+    <ellipse cx="105" cy="109" rx="6.2" ry="7.8" fill="#121A26"/>
+    <circle cx="107" cy="106" r="2.2" fill="#FFFFFF"/>
+    <ellipse cx="135" cy="109" rx="6.2" ry="7.8" fill="#121A26"/>
+    <circle cx="137" cy="106" r="2.2" fill="#FFFFFF"/>
+  </g>
+
+  
+
+  <!-- Mulut ekspresif -->
+  <path d="M108 122 Q120 134 132 122" fill="#121A26" stroke="#121A26" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M112 126 Q120 131 128 126" fill="#F06B6B"/>
+  
+  
+  
+
+      </g>
+    
+</svg>

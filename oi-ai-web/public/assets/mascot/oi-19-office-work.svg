@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220" role="img" aria-label="Maskot Oi Bekerja Ceria di Meja Kantor">
+  <style>
+    .ink { stroke: #121A26; stroke-width: 5.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ink-sm { stroke: #121A26; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+    .ink-xs { stroke: #121A26; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+
+    @keyframes workBob {
+      0%, 100% { transform: translateY(0px) rotate(-1.2deg); }
+      50% { transform: translateY(-4px) rotate(1.4deg); }
+    }
+    @keyframes typeL {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes typeR {
+      0%, 100% { transform: translateY(-4px); }
+      50% { transform: translateY(0px); }
+    }
+    @keyframes steamRise {
+      0% { transform: translateY(2px); opacity: 0.25; }
+      50% { transform: translateY(-5px); opacity: 0.9; }
+      100% { transform: translateY(-10px); opacity: 0; }
+    }
+    @keyframes checkFloat {
+      0%, 100% { transform: translateY(0px) scale(1); }
+      50% { transform: translateY(-6px) scale(1.08); }
+    }
+    @keyframes blink {
+      0%, 44%, 48%, 92%, 96%, 100% { transform: scaleY(1); }
+      46%, 94% { transform: scaleY(0.1); }
+    }
+
+    .body { transform-origin: 110px 136px; animation: workBob 2.2s ease-in-out infinite; }
+    .hand-l { animation: typeL 0.45s ease-in-out infinite; }
+    .hand-r { animation: typeR 0.45s ease-in-out infinite; }
+    .steam { animation: steamRise 1.8s ease-out infinite; }
+    .badge { transform-origin: 176px 56px; animation: checkFloat 2.4s ease-in-out infinite; }
+    .eyes { transform-box: fill-box; transform-origin: center; animation: blink 4s infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <defs>
+    <radialGradient id="oiWorkBg" cx="45%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="65%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Lingkaran latar hangat cerah -->
+  <circle cx="110" cy="110" r="100" fill="url(#oiWorkBg)"/>
+
+  <!-- Lencana centang selesai melayang -->
+  <g class="badge">
+    <circle cx="176" cy="54" r="17" fill="#10B981" class="ink-xs"/>
+    <path d="M168 54 L174 60 L185 48" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Bintang kilau kecil -->
+  <path d="M40 50 Q40 58 48 58 Q40 58 40 66 Q40 58 32 58 Q40 58 40 50Z" fill="#F59E0B" stroke="#121A26" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- Maskot Oi sedang kerja semangat -->
+  <g class="body">
+    <!-- Antena kecil -->
+    <line x1="110" y1="44" x2="110" y2="28" class="ink-sm"/>
+    <circle cx="110" cy="24" r="7.5" fill="#10B981" class="ink-xs"/>
+    <circle cx="107.8" cy="22" r="2.2" fill="#FFFFFF"/>
+
+    <!-- Badan Oi Bot -->
+    <rect x="64" y="44" width="92" height="92" rx="28" fill="#F0A42E" class="ink"/>
+    <path d="M90 52 H130 Q144 52 146 65 H74 Q76 52 90 52Z" fill="#FEF3C7" opacity="0.65"/>
+
+    <!-- Dasi mungil profesional -->
+    <path d="M104 118 H116 L114 134 L110 138 L106 134 Z" fill="#0EA5E9" class="ink-xs"/>
+
+    <!-- Visor wajah krem -->
+    <rect x="78" y="62" width="64" height="46" rx="16" fill="#FFF8EB" class="ink-sm"/>
+    <!-- Kacamata bulat pintar -->
+    <circle cx="96" cy="82" r="11" fill="#E0F2FE" fill-opacity="0.4" stroke="#121A26" stroke-width="3.2"/>
+    <circle cx="124" cy="82" r="11" fill="#E0F2FE" fill-opacity="0.4" stroke="#121A26" stroke-width="3.2"/>
+    <line x1="107" y1="82" x2="113" y2="82" stroke="#121A26" stroke-width="3.2"/>
+
+    <g class="eyes">
+      <circle cx="96" cy="82" r="4.6" fill="#121A26"/>
+      <circle cx="97.6" cy="80.2" r="1.7" fill="#FFFFFF"/>
+      <circle cx="124" cy="82" r="4.6" fill="#121A26"/>
+      <circle cx="125.6" cy="80.2" r="1.7" fill="#FFFFFF"/>
+    </g>
+
+    <ellipse cx="87" cy="95" rx="5.2" ry="3" fill="#FCA5A5" opacity="0.8"/>
+    <ellipse cx="133" cy="95" rx="5.2" ry="3" fill="#FCA5A5" opacity="0.8"/>
+    <path d="M100 94 Q110 104 120 94" fill="none" stroke="#121A26" stroke-width="3.6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Meja kerja kayu hangat -->
+  <rect x="26" y="156" width="168" height="16" rx="8" fill="#1E2E42" class="ink-sm"/>
+  <rect x="38" y="160" width="144" height="4" rx="2" fill="#38BDF8" opacity="0.45"/>
+
+  <!-- Laptop rapi di tengah meja -->
+  <rect x="76" y="118" width="68" height="40" rx="8" fill="#FFFFFF" class="ink-sm"/>
+  <rect x="83" y="125" width="54" height="26" rx="4" fill="#1E2E42"/>
+  <circle cx="110" cy="138" r="5" fill="#FBBF24"/>
+  <path d="M68 156 H152" stroke="#121A26" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Tangan mengetik cepat -->
+  <circle cx="72" cy="146" r="8.5" fill="#FFF8EB" class="ink-xs hand-l"/>
+  <circle cx="148" cy="146" r="8.5" fill="#FFF8EB" class="ink-xs hand-r"/>
+
+  <!-- Cangkir kopi hangat + uap -->
+  <g class="steam">
+    <path d="M174 122 Q178 115 174 108" fill="none" stroke="#D98A1C" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M182 124 Q186 117 182 110" fill="none" stroke="#F59E0B" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <rect x="166" y="132" width="22" height="24" rx="5" fill="#FFFFFF" class="ink-xs"/>
+  <path d="M188 137 Q196 137 196 144 Q196 151 188 151" fill="none" stroke="#121A26" stroke-width="3.2" stroke-linecap="round"/>
+  <rect x="170" y="140" width="14" height="6" rx="2" fill="#F0A42E"/>
+</svg>

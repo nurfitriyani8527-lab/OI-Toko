@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180" role="img" aria-label="Maskot Oi Juara Produk Terlaris">
+  <style>
+    .ink { stroke: #121A26; stroke-width: 4.8; stroke-linecap: round; stroke-linejoin: round; }
+    .ink-sm { stroke: #121A26; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+    @keyframes cheerHop {
+      0%, 100% { transform: translateY(0px) rotate(-2deg); }
+      50% { transform: translateY(-6px) rotate(2deg); }
+    }
+    @keyframes trophyLift {
+      0%, 100% { transform: translateY(0px) rotate(-6deg); }
+      50% { transform: translateY(-7px) rotate(6deg); }
+    }
+    @keyframes confettiPop {
+      0%, 100% { transform: scale(0.75) rotate(0deg); opacity: 0.45; }
+      50% { transform: scale(1.2) rotate(22deg); opacity: 1; }
+    }
+    @keyframes blink {
+      0%, 44%, 48%, 92%, 96%, 100% { transform: scaleY(1); }
+      46%, 94% { transform: scaleY(0.1); }
+    }
+    .champ { transform-origin: 86px 116px; animation: cheerHop 1.5s ease-in-out infinite; }
+    .trophy { transform-origin: 140px 92px; animation: trophyLift 1.5s ease-in-out infinite; }
+    .sp1 { transform-box: fill-box; transform-origin: center; animation: confettiPop 1.6s ease-in-out infinite; }
+    .sp2 { transform-box: fill-box; transform-origin: center; animation: confettiPop 1.6s ease-in-out 0.55s infinite; }
+    .eyes { transform-box: fill-box; transform-origin: center; animation: blink 3.8s infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <defs>
+    <radialGradient id="oiChampBg" cx="50%" cy="45%" r="52%">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="65%" stop-color="#FDE68A" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.18"/>
+    </radialGradient>
+  </defs>
+
+  <circle cx="90" cy="94" r="78" fill="url(#oiChampBg)"/>
+
+  <!-- Konfeti & bintang kemenangan -->
+  <g class="sp1">
+    <path d="M30 42 Q30 50 38 50 Q30 50 30 58 Q30 50 22 50 Q30 50 30 42Z" fill="#F59E0B" stroke="#121A26" stroke-width="2"/>
+  </g>
+  <g class="sp2">
+    <path d="M152 34 Q152 40 158 40 Q152 40 152 46 Q152 40 146 40 Q152 40 152 34Z" fill="#10B981" stroke="#121A26" stroke-width="2"/>
+  </g>
+  <circle cx="46" cy="28" r="4" fill="#FB7185"/>
+  <circle cx="122" cy="24" r="3.5" fill="#38BDF8"/>
+
+  <!-- Maskot Oi pakai Mahkota Juara -->
+  <g class="champ">
+    <!-- Kaki mungil -->
+    <rect x="64" y="134" width="12" height="18" rx="6" fill="#1E2E42" class="ink-sm"/>
+    <rect x="92" y="134" width="12" height="18" rx="6" fill="#1E2E42" class="ink-sm"/>
+
+    <!-- Tangan kiri bersorak -->
+    <path d="M50 100 Q30 88 26 68" fill="none" stroke="#121A26" stroke-width="11" stroke-linecap="round"/>
+    <path d="M50 100 Q30 88 26 68" fill="none" stroke="#F0A42E" stroke-width="4.8" stroke-linecap="round"/>
+    <circle cx="26" cy="66" r="7" fill="#FFF8EB" class="ink-sm"/>
+
+    <!-- Badan Oi Bot -->
+    <rect x="46" y="54" width="76" height="82" rx="24" fill="#F0A42E" class="ink"/>
+    <path d="M64 61 H104 Q114 61 115 71 H53 Q54 61 64 61Z" fill="#FEF3C7" opacity="0.65"/>
+
+    <!-- Mahkota Emas Juara #1 -->
+    <path d="M58 56 L54 30 L72 42 L84 24 L96 42 L114 30 L110 56 Z" fill="#FBBF24" class="ink-sm"/>
+    <circle cx="84" cy="45" r="4" fill="#F43F5E"/>
+    <circle cx="67" cy="47" r="3" fill="#0EA5E9"/>
+    <circle cx="101" cy="47" r="3" fill="#10B981"/>
+
+    <!-- Visor wajah super bangga -->
+    <rect x="57" y="70" width="54" height="40" rx="14" fill="#FFF8EB" class="ink-sm"/>
+    <ellipse cx="66" cy="99" rx="5.2" ry="3.2" fill="#FCA5A5" opacity="0.82"/>
+    <ellipse cx="102" cy="99" rx="5.2" ry="3.2" fill="#FCA5A5" opacity="0.82"/>
+    <g class="eyes">
+      <ellipse cx="73" cy="86" rx="5" ry="6.2" fill="#121A26"/>
+      <circle cx="74.8" cy="83.8" r="2" fill="#FFFFFF"/>
+      <ellipse cx="95" cy="86" rx="5" ry="6.2" fill="#121A26"/>
+      <circle cx="96.8" cy="83.8" r="2" fill="#FFFFFF"/>
+    </g>
+    <path d="M74 96 Q84 108 94 96 Z" fill="#121A26"/>
+    <path d="M78 100 Q84 104 90 100" fill="#FB7185"/>
+
+    <!-- Medali pita juara di dada -->
+    <rect x="64" y="116" width="40" height="12" rx="6" fill="#1E2E42" class="ink-sm"/>
+    <circle cx="84" cy="122" r="4" fill="#FCD34D"/>
+  </g>
+
+  <!-- Tangan kanan mengangkat Piala Emas #1 -->
+  <g class="trophy">
+    <path d="M118 98 Q134 94 140 82" fill="none" stroke="#121A26" stroke-width="10" stroke-linecap="round"/>
+    <path d="M118 98 Q134 94 140 82" fill="none" stroke="#F0A42E" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Piala Emas -->
+    <path d="M126 50 H156 V66 Q156 80 141 80 Q126 80 126 66 Z" fill="#FBBF24" class="ink-sm"/>
+    <path d="M126 56 Q116 56 116 64 Q116 71 126 71" fill="none" stroke="#121A26" stroke-width="3.2"/>
+    <path d="M156 56 Q166 56 166 64 Q166 71 156 71" fill="none" stroke="#121A26" stroke-width="3.2"/>
+    <rect x="137" y="79" width="8" height="10" fill="#D97706" class="ink-sm"/>
+    <rect x="130" y="88" width="22" height="7" rx="3" fill="#1E2E42" class="ink-sm"/>
+    <text x="141" y="70" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="900" fill="#121A26">1</text>
+    <circle cx="132" cy="86" r="6" fill="#FFF8EB" class="ink-sm"/>
+  </g>
+</svg>

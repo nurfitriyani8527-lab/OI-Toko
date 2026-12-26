@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 132" width="132" height="132" role="img" aria-label="Maskot Pemandu Cabang Se-Indonesia">
+  <style>
+    @keyframes lbBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @keyframes lbPin { 0%, 100% { transform: translateY(0px) scale(1); } 50% { transform: translateY(-6px) scale(1.08); } }
+    @keyframes lbBlink { 0%, 44%, 48%, 92%, 96%, 100% { transform: scaleY(1); } 46%, 94% { transform: scaleY(0.12); } }
+    .bot { transform-origin: 50px 72px; animation: lbBob 2.4s ease-in-out infinite; }
+    .pin { transform-origin: 96px 46px; animation: lbPin 1.7s ease-in-out infinite; }
+    .eyes { transform-box: fill-box; transform-origin: center; animation: lbBlink 3.8s infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="6" y="6" width="120" height="120" rx="30" fill="#ECFDF5"/>
+  <circle cx="66" cy="70" r="48" fill="#A7F3D0" opacity="0.62"/>
+  <g class="bot">
+    <rect x="18" y="38" width="62" height="60" rx="20" fill="#F0A42E" stroke="#121A26" stroke-width="4.5"/>
+    <rect x="27" y="48" width="44" height="32" rx="11" fill="#FFF8EB" stroke="#121A26" stroke-width="3.5"/>
+    <g class="eyes">
+      <ellipse cx="40" cy="61" rx="4" ry="5" fill="#121A26"/>
+      <circle cx="41.4" cy="59.4" r="1.4" fill="#FFFFFF"/>
+      <ellipse cx="58" cy="61" rx="4" ry="5" fill="#121A26"/>
+      <circle cx="59.4" cy="59.4" r="1.4" fill="#FFFFFF"/>
+    </g>
+    <path d="M42 71 Q49 78 56 71 Z" fill="#121A26"/>
+    <!-- Mini Folded Nusantara Map -->
+    <polygon points="62,74 82,66 100,74 116,66 116,102 100,110 82,102 62,110" fill="#E0F2FE" stroke="#121A26" stroke-width="3.4" stroke-linejoin="round"/>
+    <path d="M70 86 Q86 80 108 90" fill="none" stroke="#10B981" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- Bouncing Location Pin -->
+  <g class="pin">
+    <path d="M96 18 C84 18, 76 27, 76 38 C76 52, 96 68, 96 68 C96 68, 116 52, 116 38 C116 27, 108 18, 96 18 Z" fill="#F59E0B" stroke="#121A26" stroke-width="3.6" stroke-linejoin="round"/>
+    <circle cx="96" cy="38" r="7.5" fill="#FFFFFF" stroke="#121A26" stroke-width="2.8"/>
+  </g>
+</svg>

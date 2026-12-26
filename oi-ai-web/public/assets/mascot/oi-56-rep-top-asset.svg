@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Maskot Top 5 Nilai Aset Produk">
+  <style>
+    @keyframes taBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3.5px); } }
+    @keyframes taBar { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+    .bot { transform-origin: 46px 70px; animation: taBob 2.4s ease-in-out infinite; }
+    .gold { transform-origin: 84px 58px; animation: taBar 1.8s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="4" y="4" width="112" height="112" rx="28" fill="#FEFCE8"/>
+  <circle cx="58" cy="64" r="45" fill="#FEF08A" opacity="0.62"/>
+  <g class="bot">
+    <rect x="16" y="38" width="56" height="56" rx="18" fill="#F0A42E" stroke="#121A26" stroke-width="4.4"/>
+    <rect x="24" y="48" width="40" height="29" rx="10" fill="#FFF8EB" stroke="#121A26" stroke-width="3.2"/>
+    <ellipse cx="36" cy="60" rx="3.8" ry="4.6" fill="#121A26"/>
+    <circle cx="37.2" cy="58.5" r="1.4" fill="#FFFFFF"/>
+    <ellipse cx="52" cy="60" rx="3.8" ry="4.6" fill="#121A26"/>
+    <circle cx="53.2" cy="58.5" r="1.4" fill="#FFFFFF"/>
+    <path d="M38 69 Q44 75 50 69" fill="none" stroke="#121A26" stroke-width="3.4" stroke-linecap="round"/>
+  </g>
+  <!-- Stacked Gold Asset Bars -->
+  <g class="gold">
+    <polygon points="64,74 72,62 98,62 106,74" fill="#F59E0B" stroke="#121A26" stroke-width="3.2" stroke-linejoin="round"/>
+    <polygon points="60,88 68,76 94,76 102,88" fill="#FBBF24" stroke="#121A26" stroke-width="3.2" stroke-linejoin="round"/>
+    <polygon points="70,58 78,46 96,46 104,58" fill="#FDE047" stroke="#121A26" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M84 24 L86 30 L92 32 L86 34 L84 40 L82 34 L76 32 L82 30 Z" fill="#10B981"/>
+  </g>
+</svg>

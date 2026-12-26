@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="Loading animation">
+  <style>
+    .ring-a { transform-origin: 60px 60px; animation: spinA 1.15s linear infinite; }
+    .ring-b { transform-origin: 60px 60px; animation: spinB 1.6s linear infinite reverse; }
+    @keyframes spinA { to { transform: rotate(360deg); } }
+    @keyframes spinB { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+  </style>
+  <circle cx="60" cy="60" r="46" stroke="#D98A1C" stroke-opacity="0.16" stroke-width="8"/>
+  <circle class="ring-a" cx="60" cy="60" r="46" stroke="#D98A1C" stroke-width="8" stroke-linecap="round" stroke-dasharray="190 120"/>
+  <circle class="ring-b" cx="60" cy="60" r="30" stroke="#1E2E42" stroke-width="6" stroke-linecap="round" stroke-dasharray="110 90"/>
+</svg>

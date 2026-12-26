@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320" fill="none" role="img" aria-label="Interactive hero orbit graphic">
+  <style>
+    .orbit { transform-origin: 210px 160px; animation: spin 18s linear infinite; }
+    .floatA { animation: floatY 4.2s ease-in-out infinite; }
+    .floatB { animation: floatY 5.1s ease-in-out 0.9s infinite; }
+    .dash { stroke-dasharray: 8 8; animation: flow 2.4s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes floatY { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-8px); } }
+    @keyframes flow { to { stroke-dashoffset: -32; } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+  </style>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D98A1C" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#D98A1C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="210" cy="160" r="140" fill="url(#glow)"/>
+  <circle class="orbit" cx="210" cy="160" r="106" stroke="#2A4365" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="10 10"/>
+  <path class="dash" d="M88 112 C150 90, 260 90, 332 132" stroke="#D98A1C" stroke-width="2.5" stroke-linecap="round"/>
+  <path class="dash" d="M96 218 C165 245, 275 235, 326 196" stroke="#2A4365" stroke-width="2.5" stroke-linecap="round"/>
+  <rect class="floatA" x="150" y="106" width="120" height="108" rx="20" fill="#0f172a" fill-opacity="0.88" stroke="#D98A1C" stroke-width="2"/>
+  <circle cx="210" cy="150" r="22" fill="#D98A1C" fill-opacity="0.2" stroke="#2A4365" stroke-width="2.5"/>
+  <path d="M201 150L208 157L221 143" stroke="#2A4365" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="174" y="186" width="72" height="8" rx="4" fill="#D98A1C" fill-opacity="0.55"/>
+  <g class="floatB">
+    <rect x="46" y="88" width="76" height="44" rx="12" fill="#0f172a" fill-opacity="0.9" stroke="#2A4365" stroke-opacity="0.6" stroke-width="1.5"/>
+    <circle cx="66" cy="110" r="6" fill="#2A4365"/>
+    <rect x="80" y="106" width="28" height="7" rx="3.5" fill="#e2e8f0" fill-opacity="0.75"/>
+  </g>
+  <g class="floatA">
+    <rect x="294" y="178" width="84" height="46" rx="12" fill="#0f172a" fill-opacity="0.9" stroke="#D98A1C" stroke-opacity="0.7" stroke-width="1.5"/>
+    <circle cx="314" cy="201" r="6" fill="#D98A1C"/>
+    <rect x="328" y="197" width="34" height="7" rx="3.5" fill="#e2e8f0" fill-opacity="0.75"/>
+  </g>
+</svg>

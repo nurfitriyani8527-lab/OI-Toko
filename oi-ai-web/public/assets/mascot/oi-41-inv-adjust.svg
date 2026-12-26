@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220" role="img" aria-label="Maskot Oi Menyesuaikan Stok Barang">
+  <style>
+    .ink { stroke: #121A26; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+    .ink-sm { stroke: #121A26; stroke-width: 3.8; stroke-linecap: round; stroke-linejoin: round; }
+    .ink-xs { stroke: #121A26; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }
+    @keyframes adjHop {
+      0%, 100% { transform: translateY(0px) rotate(-2deg); }
+      50% { transform: translateY(-7px) rotate(2deg); }
+    }
+    @keyframes badgeFloatA {
+      0%, 100% { transform: translateY(0px) scale(1); }
+      50% { transform: translateY(-7px) scale(1.1); }
+    }
+    @keyframes badgeFloatB {
+      0%, 100% { transform: translateY(-4px) scale(1.06); }
+      50% { transform: translateY(3px) scale(0.95); }
+    }
+    @keyframes gearSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .bot { transform-origin: 110px 124px; animation: adjHop 1.4s ease-in-out infinite; }
+    .plus-b { transform-origin: 42px 58px; animation: badgeFloatA 1.5s ease-in-out infinite; }
+    .minus-b { transform-origin: 178px 60px; animation: badgeFloatB 1.5s ease-in-out infinite; }
+    .gear { transform-origin: 110px 30px; animation: gearSpin 5s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <defs>
+    <radialGradient id="oiAdjBg" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="58%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#A7F3D0" stop-opacity="0.45"/>
+    </radialGradient>
+  </defs>
+
+  <circle cx="110" cy="110" r="96" fill="url(#oiAdjBg)"/>
+
+  <!-- Lencana + Hijau & - Coral Melayang -->
+  <g class="plus-b">
+    <circle cx="42" cy="58" r="19" fill="#10B981" class="ink-sm"/>
+    <path d="M42 49 V67 M33 58 H51" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+  <g class="minus-b">
+    <circle cx="178" cy="60" r="18" fill="#0EA5E9" class="ink-sm"/>
+    <path d="M170 60 H186" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Gear kecil berputar di atas kepala -->
+  <g class="gear">
+    <circle cx="110" cy="30" r="11" fill="#FBBF24" class="ink-xs"/>
+    <circle cx="110" cy="30" r="4.5" fill="#121A26"/>
+  </g>
+
+  <g class="bot">
+    <rect x="86" y="156" width="14" height="22" rx="7" fill="#1E2E42" class="ink-sm"/>
+    <rect x="120" y="156" width="14" height="22" rx="7" fill="#1E2E42" class="ink-sm"/>
+
+    <!-- Badan Oi Bot -->
+    <rect x="66" y="54" width="88" height="98" rx="28" fill="#F0A42E" class="ink"/>
+    <path d="M90 61 H130 Q142 61 144 73 H76 Q78 61 90 61Z" fill="#FEF3C7" opacity="0.65"/>
+
+    <!-- Visor wajah super ramah -->
+    <rect x="79" y="72" width="62" height="44" rx="15" fill="#FFF8EB" class="ink-sm"/>
+    <ellipse cx="88" cy="105" rx="5.2" ry="3" fill="#FCA5A5" opacity="0.82"/>
+    <ellipse cx="132" cy="105" rx="5.2" ry="3" fill="#FCA5A5" opacity="0.82"/>
+    <ellipse cx="97" cy="91" rx="5.4" ry="6.6" fill="#121A26"/>
+    <circle cx="98.8" cy="88.8" r="2.1" fill="#FFFFFF"/>
+    <ellipse cx="123" cy="91" rx="5.4" ry="6.6" fill="#121A26"/>
+    <circle cx="124.8" cy="88.8" r="2.1" fill="#FFFFFF"/>
+    <path d="M99 102 Q110 113 121 102 Z" fill="#121A26"/>
+    <path d="M103 106 Q110 110 117 106" fill="#FB7185"/>
+
+    <!-- Peti Stok yang dipeluk rapi di depan -->
+    <rect x="72" y="122" width="76" height="44" rx="9" fill="#D97706" class="ink-sm"/>
+    <line x1="74" y1="142" x2="146" y2="142" stroke="#121A26" stroke-width="3"/>
+    <rect x="97" y="124" width="26" height="16" rx="4" fill="#FEF3C7" class="ink-xs"/>
+    <!-- Tangan memeluk sisi peti -->
+    <circle cx="68" cy="142" r="9" fill="#FFF8EB" class="ink-sm"/>
+    <circle cx="152" cy="142" r="9" fill="#FFF8EB" class="ink-sm"/>
+  </g>
+</svg>

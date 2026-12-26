@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180" role="img" aria-label="Maskot Handphone Asisten Belanja Oi AI">
+  <style>
+    @keyframes phFloat { 0%, 100% { transform: translateY(0px) rotate(-1.5deg); } 50% { transform: translateY(-6px) rotate(1.5deg); } }
+    @keyframes phWave { 0%, 100% { transform: rotate(-16deg); } 50% { transform: rotate(22deg); } }
+    @keyframes phBlink { 0%, 44%, 48%, 92%, 96%, 100% { transform: scaleY(1); } 46%, 94% { transform: scaleY(0.12); } }
+    @keyframes phPop { 0%, 100% { transform: scale(0.94) translateY(0px); } 50% { transform: scale(1.08) translateY(-4px); } }
+    @keyframes phBag { 0%, 100% { transform: rotate(-5deg); } 50% { transform: rotate(6deg); } }
+    .phone { transform-origin: 90px 96px; animation: phFloat 3s ease-in-out infinite; }
+    .arm { transform-origin: 130px 98px; animation: phWave 0.95s ease-in-out infinite; }
+    .eyes { transform-box: fill-box; transform-origin: center; animation: phBlink 3.9s infinite; }
+    .bub { transform-origin: 144px 40px; animation: phPop 2s ease-in-out infinite; }
+    .bag { transform-origin: 34px 112px; animation: phBag 1.9s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <!-- Soft Ambient Halo -->
+  <circle cx="90" cy="96" r="74" fill="#FEF3C7" opacity="0.26"/>
+  <circle cx="90" cy="96" r="58" fill="#38BDF8" opacity="0.14"/>
+
+  <g class="phone">
+    <!-- Left Arm holding cute shopping bag -->
+    <g class="bag">
+      <path d="M52 104 Q34 104 34 114" fill="none" stroke="#121A26" stroke-width="7" stroke-linecap="round"/>
+      <path d="M52 104 Q34 104 34 114" fill="none" stroke="#F0A42E" stroke-width="3.4" stroke-linecap="round"/>
+      <path d="M25 114 C25 104, 43 104, 43 114" fill="none" stroke="#121A26" stroke-width="3"/>
+      <rect x="20" y="114" width="28" height="28" rx="7" fill="#10B981" stroke="#121A26" stroke-width="3.5"/>
+      <path d="M28 128 L33 133 L41 123" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Right Waving Arm -->
+    <g class="arm">
+      <path d="M128 100 Q148 92 150 72" fill="none" stroke="#121A26" stroke-width="7.5" stroke-linecap="round"/>
+      <path d="M128 100 Q148 92 150 72" fill="none" stroke="#F0A42E" stroke-width="3.6" stroke-linecap="round"/>
+      <circle cx="150" cy="70" r="6" fill="#FFF8EB" stroke="#121A26" stroke-width="3.2"/>
+    </g>
+
+    <!-- Cute Smartphone Body -->
+    <rect x="46" y="24" width="88" height="136" rx="22" fill="#182334" stroke="#121A26" stroke-width="4.5"/>
+    <!-- Inner Glowing Screen -->
+    <rect x="54" y="34" width="72" height="114" rx="15" fill="#F0F9FF" stroke="#38BDF8" stroke-width="2.2"/>
+    <!-- Phone Top Speaker Pill -->
+    <rect x="78" y="39" width="24" height="5" rx="2.5" fill="#121A26"/>
+
+    <!-- Oi Mascot Face Inside Phone Screen -->
+    <rect x="61" y="50" width="58" height="52" rx="16" fill="#F0A42E" stroke="#121A26" stroke-width="3.6"/>
+    <path d="M72 54 H108 Q113 54 114 60 H66 Q67 54 72 54Z" fill="#FEF3C7" opacity="0.65"/>
+    <rect x="68" y="61" width="44" height="30" rx="10" fill="#FFF8EB" stroke="#121A26" stroke-width="3"/>
+    <g class="eyes">
+      <ellipse cx="81" cy="73" rx="3.8" ry="4.7" fill="#121A26"/>
+      <circle cx="82.2" cy="71.5" r="1.4" fill="#FFFFFF"/>
+      <ellipse cx="99" cy="73" rx="3.8" ry="4.7" fill="#121A26"/>
+      <circle cx="100.2" cy="71.5" r="1.4" fill="#FFFFFF"/>
+    </g>
+    <path d="M83 82 Q90 89 97 82 Z" fill="#121A26"/>
+    <ellipse cx="75" cy="81.5" rx="3.5" ry="2" fill="#FCA5A5" opacity="0.85"/>
+    <ellipse cx="105" cy="81.5" rx="3.5" ry="2" fill="#FCA5A5" opacity="0.85"/>
+
+    <!-- Mini App UI Cards inside Phone Screen -->
+    <rect x="62" y="109" width="56" height="14" rx="7" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2"/>
+    <circle cx="71" cy="116" r="3.5" fill="#10B981"/>
+    <rect x="78" y="114" width="32" height="4" rx="2" fill="#94A3B8"/>
+
+    <!-- Order CTA Pill inside Phone Screen -->
+    <rect x="64" y="128" width="52" height="14" rx="7" fill="#F59E0B" stroke="#121A26" stroke-width="2.4"/>
+    <rect x="76" y="133.5" width="28" height="3.2" rx="1.6" fill="#121A26"/>
+
+    <!-- Tiny Feet -->
+    <ellipse cx="74" cy="162" rx="10" ry="5" fill="#121A26"/>
+    <ellipse cx="106" cy="162" rx="10" ry="5" fill="#121A26"/>
+  </g>
+
+  <!-- Floating Chat Helper Bubble -->
+  <g class="bub">
+    <rect x="116" y="14" width="52" height="32" rx="14" fill="#10B981" stroke="#121A26" stroke-width="3.4"/>
+    <polygon points="124,44 118,54 134,46" fill="#10B981" stroke="#121A26" stroke-width="2.8" stroke-linejoin="round"/>
+    <circle cx="132" cy="30" r="3" fill="#FFFFFF"/>
+    <circle cx="142" cy="30" r="3" fill="#FFFFFF"/>
+    <circle cx="152" cy="30" r="3" fill="#FFFFFF"/>
+  </g>
+</svg>

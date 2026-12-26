@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 180" width="220" height="180" role="img" aria-label="Maskot Oi Grafik Omzet Cabang">
+  <style>
+    .ink { stroke: #121A26; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+    .ink-sm { stroke: #121A26; stroke-width: 3.8; stroke-linecap: round; stroke-linejoin: round; }
+    .ink-xs { stroke: #121A26; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }
+
+    @keyframes hopCoin {
+      0%, 100% { transform: translateY(0px) rotate(-2deg); }
+      50% { transform: translateY(-8px) rotate(3deg); }
+    }
+    @keyframes barPulse1 {
+      0%, 100% { transform: scaleY(1); }
+      50% { transform: scaleY(1.08); }
+    }
+    @keyframes barPulse2 {
+      0%, 100% { transform: scaleY(1); }
+      50% { transform: scaleY(1.1); }
+    }
+    @keyframes coinFloat {
+      0%, 100% { transform: translateY(0px) scale(1); }
+      50% { transform: translateY(-7px) scale(1.08); }
+    }
+    @keyframes waveArm {
+      0%, 100% { transform: rotate(-18deg); }
+      50% { transform: rotate(22deg); }
+    }
+    @keyframes blink {
+      0%, 44%, 48%, 92%, 96%, 100% { transform: scaleY(1); }
+      46%, 94% { transform: scaleY(0.1); }
+    }
+
+    .bot { transform-origin: 120px 96px; animation: hopCoin 1.7s ease-in-out infinite; }
+    .b1 { transform-origin: 54px 162px; animation: barPulse1 2.2s ease-in-out infinite; }
+    .b2 { transform-origin: 96px 162px; animation: barPulse2 2.2s ease-in-out 0.35s infinite; }
+    .b3 { transform-origin: 138px 162px; animation: barPulse1 2.2s ease-in-out 0.7s infinite; }
+    .coin { transform-origin: 178px 46px; animation: coinFloat 1.8s ease-in-out infinite; }
+    .arm-r { transform-origin: 152px 84px; animation: waveArm 0.8s ease-in-out infinite; }
+    .eyes { transform-box: fill-box; transform-origin: center; animation: blink 3.8s infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <!-- Soft background halo -->
+  <ellipse cx="110" cy="108" rx="92" ry="62" fill="#E0F2FE" opacity="0.65"/>
+
+  <!-- 3 Batang Grafik Warna-Warni Naik -->
+  <g class="b1">
+    <rect x="38" y="128" width="30" height="34" rx="8" fill="#1E2E42" class="ink-sm"/>
+  </g>
+  <g class="b2">
+    <rect x="78" y="108" width="30" height="54" rx="8" fill="#0EA5E9" class="ink-sm"/>
+    <rect x="84" y="114" width="6" height="40" rx="3" fill="#BAE6FD" opacity="0.6"/>
+  </g>
+  <g class="b3">
+    <rect x="118" y="88" width="34" height="74" rx="9" fill="#10B981" class="ink-sm"/>
+    <rect x="125" y="95" width="7" height="58" rx="3.5" fill="#A7F3D0" opacity="0.65"/>
+  </g>
+  <!-- Garis dasar -->
+  <line x1="24" y1="164" x2="196" y2="164" stroke="#121A26" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Koin emas & panah naik berkilau -->
+  <g class="coin">
+    <circle cx="180" cy="48" r="18" fill="#FBBF24" class="ink-xs"/>
+    <circle cx="180" cy="48" r="12" fill="#FEF3C7" stroke="#D98A1C" stroke-width="2"/>
+    <path d="M174 51 L180 43 L186 51" fill="none" stroke="#B87110" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="180" y1="44" x2="180" y2="55" stroke="#B87110" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Maskot Oi melompat senang di atas batang tertinggi -->
+  <g class="bot">
+    <!-- Tangan kanan menunjuk ke atas / melambai -->
+    <g class="arm-r">
+      <path d="M150 74 Q166 64 170 50" fill="none" stroke="#121A26" stroke-width="10" stroke-linecap="round"/>
+      <path d="M150 74 Q166 64 170 50" fill="none" stroke="#F0A42E" stroke-width="4.5" stroke-linecap="round"/>
+      <circle cx="170" cy="48" r="6.5" fill="#FFF8EB" class="ink-xs"/>
+    </g>
+    <!-- Tangan kiri ceria -->
+    <path d="M96 74 Q78 68 74 54" fill="none" stroke="#121A26" stroke-width="10" stroke-linecap="round"/>
+    <path d="M96 74 Q78 68 74 54" fill="none" stroke="#F0A42E" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="74" cy="52" r="6.5" fill="#FFF8EB" class="ink-xs"/>
+
+    <!-- Kaki mungil -->
+    <rect x="110" y="92" width="10" height="14" rx="5" fill="#1E2E42" class="ink-xs"/>
+    <rect x="128" y="92" width="10" height="14" rx="5" fill="#1E2E42" class="ink-xs"/>
+
+    <!-- Badan Oi Bot -->
+    <rect x="92" y="34" width="62" height="62" rx="19" fill="#F0A42E" class="ink"/>
+    <path d="M107 40 H139 Q147 40 148 48 H98 Q99 40 107 40Z" fill="#FEF3C7" opacity="0.65"/>
+    <!-- Antena -->
+    <line x1="123" y1="34" x2="123" y2="21" class="ink-xs"/>
+    <circle cx="123" cy="17" r="6" fill="#0EA5E9" class="ink-xs"/>
+
+    <!-- Visor wajah -->
+    <rect x="102" y="46" width="42" height="32" rx="12" fill="#FFF8EB" class="ink-xs"/>
+    <ellipse cx="110" cy="69" rx="4.2" ry="2.5" fill="#FCA5A5" opacity="0.8"/>
+    <ellipse cx="136" cy="69" rx="4.2" ry="2.5" fill="#FCA5A5" opacity="0.8"/>
+    <g class="eyes">
+      <ellipse cx="115" cy="59" rx="4.2" ry="5.2" fill="#121A26"/>
+      <circle cx="116.5" cy="57.2" r="1.5" fill="#FFFFFF"/>
+      <ellipse cx="131" cy="59" rx="4.2" ry="5.2" fill="#121A26"/>
+      <circle cx="132.5" cy="57.2" r="1.5" fill="#FFFFFF"/>
+    </g>
+    <path d="M115 67 Q123 76 131 67 Z" fill="#121A26"/>
+    <path d="M118.5 70.5 Q123 73.5 127.5 70.5" fill="#FB7185"/>
+  </g>
+</svg>

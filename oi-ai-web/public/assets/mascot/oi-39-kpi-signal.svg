@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Maskot KPI Sinyal Saluran WhatsApp">
+  <style>
+    @keyframes sigBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
+    @keyframes barGlow { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    @keyframes blink { 0%, 44%, 48%, 92%, 96%, 100% { transform: scaleY(1); } 46%, 94% { transform: scaleY(0.1); } }
+    .bot { transform-origin: 54px 68px; animation: sigBob 2.4s ease-in-out infinite; }
+    .b1 { animation: barGlow 1.5s ease-in-out infinite; }
+    .b2 { animation: barGlow 1.5s ease-in-out 0.25s infinite; }
+    .b3 { animation: barGlow 1.5s ease-in-out 0.5s infinite; }
+    .eyes { transform-box: fill-box; transform-origin: center; animation: blink 4s infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="4" y="4" width="112" height="112" rx="28" fill="#ECFDF5"/>
+  <circle cx="60" cy="64" r="46" fill="#D1FAE5" opacity="0.72"/>
+  <g class="bot">
+    <line x1="54" y1="36" x2="54" y2="20" stroke="#121A26" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="54" cy="17" r="6.5" fill="#10B981" stroke="#121A26" stroke-width="3.2"/>
+    <rect x="22" y="36" width="64" height="64" rx="21" fill="#F0A42E" stroke="#121A26" stroke-width="4.8"/>
+    <path d="M37 42 H71 Q79 42 80 50 H28 Q29 42 37 42Z" fill="#FEF3C7" opacity="0.65"/>
+    <rect x="31" y="48" width="46" height="34" rx="12" fill="#FFF8EB" stroke="#121A26" stroke-width="3.6"/>
+    <g class="eyes">
+      <ellipse cx="44" cy="62" rx="4.5" ry="5.6" fill="#121A26"/>
+      <circle cx="45.5" cy="60" r="1.7" fill="#FFFFFF"/>
+      <ellipse cx="64" cy="62" rx="4.5" ry="5.6" fill="#121A26"/>
+      <circle cx="65.5" cy="60" r="1.7" fill="#FFFFFF"/>
+    </g>
+    <path d="M46 72 Q54 79 62 72 Z" fill="#121A26"/>
+    <ellipse cx="38" cy="72" rx="4.2" ry="2.5" fill="#FCA5A5" opacity="0.8"/>
+    <ellipse cx="70" cy="72" rx="4.2" ry="2.5" fill="#FCA5A5" opacity="0.8"/>
+  </g>
+  <!-- Lencana Bar Sinyal Penuh di pojok kanan atas -->
+  <rect x="74" y="16" width="34" height="30" rx="10" fill="#121A26" stroke="#10B981" stroke-width="3"/>
+  <rect x="81" y="34" width="4.5" height="6" rx="2" fill="#10B981" class="b1"/>
+  <rect x="88.5" y="29" width="4.5" height="11" rx="2" fill="#34D399" class="b2"/>
+  <rect x="96" y="23" width="4.5" height="17" rx="2" fill="#6EE7B7" class="b3"/>
+</svg>

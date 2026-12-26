@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Maskot KPI Pesanan Menunggu">
+  <style>
+    @keyframes tickBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
+    @keyframes bellRing { 0%, 100% { transform: rotate(-10deg); } 50% { transform: rotate(12deg); } }
+    @keyframes blink { 0%, 44%, 48%, 92%, 96%, 100% { transform: scaleY(1); } 46%, 94% { transform: scaleY(0.1); } }
+    .bot { transform-origin: 54px 66px; animation: tickBob 2.5s ease-in-out infinite; }
+    .clock { transform-origin: 92px 34px; animation: bellRing 1.5s ease-in-out infinite; }
+    .eyes { transform-box: fill-box; transform-origin: center; animation: blink 4s infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="4" y="4" width="112" height="112" rx="28" fill="#FFFBEB"/>
+  <circle cx="60" cy="64" r="46" fill="#FEF3C7" opacity="0.85"/>
+  <g class="bot">
+    <rect x="22" y="36" width="66" height="66" rx="22" fill="#F0A42E" stroke="#121A26" stroke-width="4.8"/>
+    <path d="M38 42 H72 Q80 42 81 50 H29 Q30 42 38 42Z" fill="#FEF3C7" opacity="0.65"/>
+    <rect x="31" y="48" width="48" height="36" rx="13" fill="#FFF8EB" stroke="#121A26" stroke-width="3.6"/>
+    <g class="eyes">
+      <ellipse cx="45" cy="63" rx="4.8" ry="6" fill="#121A26"/>
+      <circle cx="46.6" cy="61" r="1.8" fill="#FFFFFF"/>
+      <ellipse cx="65" cy="63" rx="4.8" ry="6" fill="#121A26"/>
+      <circle cx="66.6" cy="61" r="1.8" fill="#FFFFFF"/>
+    </g>
+    <path d="M47 73 Q55 81 63 73" fill="none" stroke="#121A26" stroke-width="3.5" stroke-linecap="round"/>
+    <ellipse cx="38" cy="74" rx="4.5" ry="2.8" fill="#FCA5A5" opacity="0.8"/>
+    <ellipse cx="72" cy="74" rx="4.5" ry="2.8" fill="#FCA5A5" opacity="0.8"/>
+  </g>
+  <g class="clock">
+    <circle cx="90" cy="34" r="18" fill="#FFFFFF" stroke="#121A26" stroke-width="4"/>
+    <circle cx="90" cy="34" r="12" fill="#FEF3C7"/>
+    <path d="M90 26 V34 L96 38" fill="none" stroke="#D97706" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

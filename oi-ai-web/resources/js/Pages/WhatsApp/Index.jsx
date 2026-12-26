@@ -656,15 +656,24 @@ export default function WhatsAppIndex({
         setSimBusy(true);
 
         try {
-            const csrf = document.querySelector('meta[name="csrf-token"]')?.content;
+            const xsrfMatch = document.cookie.match(/(?:^|;\s*)XSRF-TOKEN=([^;]+)/);
+            const xsrfToken = xsrfMatch ? decodeURIComponent(xsrfMatch[1]) : '';
+            const csrfMeta = document.querySelector('meta[name="csrf-token"]')?.content || '';
+            const headers = {
+                'Content-Type': 'application/json',
+                Accept: 'application/json',
+                'X-Requested-With': 'XMLHttpRequest',
+            };
+            if (xsrfToken) {
+                headers['X-XSRF-TOKEN'] = xsrfToken;
+            } else if (csrfMeta) {
+                headers['X-CSRF-TOKEN'] = csrfMeta;
+            }
+
             const res = await fetch('/whatsapp/simulate', {
                 method: 'POST',
-                headers: {
-                    'Content-Type': 'application/json',
-                    Accept: 'application/json',
-                    'X-CSRF-TOKEN': csrf || '',
-                    'X-Requested-With': 'XMLHttpRequest',
-                },
+                credentials: 'same-origin',
+                headers,
                 body: JSON.stringify({ phone: simPhone, text: userText }),
             });
 
